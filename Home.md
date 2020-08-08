@@ -40,3 +40,19 @@ https://medium.com/@ImpactQA/10-best-performance-load-testing-tools-in-2019-c59c
 https://www.boce.com/
 
 https://www.17ce.com/
+
+
+https://tech.olx.com/goad-the-best-new-load-testing-tool-898f90740fc7
+
+
+https://github.com/Nordstrom/serverless-artillery
+
+https://loadninja.com/resources/articles/performance-testing/key-performance-metrics-to-watch-in-load-tests/
+
+https://k6.io/docs/testing-guides/load-testing-websites
+
+https://www.soapui.org/learn/load-testing/key-performance-indicators-for-load-testing/
+
+https://loadstorm.com/load-testing-metrics/
+
+https://performancelabus.com/load-testing-metrics/#2
