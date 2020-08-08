@@ -6,12 +6,11 @@ https://github.com/dfang/goad/wiki/how-to-fix
 know how it work.
 https://github.com/dfang/goad/wiki/how-goad-works
 
-then maybe improve it when possible.
+then maybe improve it when possible. btw, there is a lot of tools available ....
 
 - can deploy to aliyun, tencent cloud or other cloud
 - abstract cloud provider as plugin
 - maybe more metrics
-
 
 [负载测试(Load testing)、压力测试(Stress Test,应称为强度测试)、性能测试等很容易搞混](https://baike.baidu.com/item/%E8%B4%9F%E8%BD%BD%E6%B5%8B%E8%AF%95/10921210)
 
